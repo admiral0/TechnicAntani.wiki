@@ -12,7 +12,7 @@ You should install these using your package manager
 `git clone http://github.com/AntaniCraft/TechnicAntani.git`  
 2. Enter the directory
 `cd TechnicAntani`
-3. Edit TechnicAntani/settings.py with settings for your environment
+3. Edit TechnicAntani/settings.py with settings [for your environment](https://github.com/AntaniCraft/TechnicAntani/wiki/Editing-Settings#development)
 4. Create database/tables and admin user
 `./manage.py syncdb`
 ### Running development server

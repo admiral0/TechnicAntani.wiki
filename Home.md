@@ -20,5 +20,6 @@ TechnicAntani adds some features that I missed when running Solder on my mc serv
  * Other solder features
  
 ## Resources
-[Development](https://github.com/AntaniCraft/TechnicAntani/wiki/Development)
-[Templetes](https://github.com/AntaniCraft/TechnicAntani/wiki/Templates)
+* [Development](https://github.com/AntaniCraft/TechnicAntani/wiki/Development) - How to setup and test in a development environment
+* [Templetes](https://github.com/AntaniCraft/TechnicAntani/wiki/Templates) - How to change appearance of the pages
+* [Deploying](https://github.com/AntaniCraft/TechnicAntani/wiki/Deploy) - How to deploy to a production server - You should go here if you just wish to install TechnicAntani

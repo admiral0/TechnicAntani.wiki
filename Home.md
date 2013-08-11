@@ -19,17 +19,6 @@ TechnicAntani adds some features that I missed when running Solder on my mc serv
  * Technic Platform integration. Implements solder api
  * Other solder features
  
-## Installing
-It's quite complicated at the moment.
- * edit TechnicAntani/settings.py
- * Deploy the django app somewhere.
- * run ./manage.py syncdb
- * In the admin page add 3 required antani settings
-TODO
-
-## TODO
- * Prettier HTML + templating
- * User managing without django admin
- * Documentation
- * Multiple api key support?
- * Modpack import/export?
+## Resources
+[Development](https://github.com/AntaniCraft/TechnicAntani/wiki/Development)
+[Templetes](https://github.com/AntaniCraft/TechnicAntani/wiki/Templates)

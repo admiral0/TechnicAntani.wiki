@@ -13,3 +13,9 @@ You should install these using your package manager
 2. Enter the directory
 `cd TechnicAntani`
 3. Edit TechnicAntani/settings.py with settings for your environment
+4. Create database/tables and admin user
+`./manage.py syncdb`
+### Running development server
+Enter TechnicAntani directory  
+`./manage.py runserver`  
+That's it. You should have now running the server on http://127.0.0.1:8000/

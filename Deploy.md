@@ -25,6 +25,7 @@ Create database tables and create admin user:
 **You need to perform these steps as _root_.**
 `cp /home/antani/TechnicAntani/deploy/technicantaninginx /etc/nginx/sites-available/technicantani`  
 Edit _/etc/nginx/sites-available/technicantani_ to set domain  
+`ln -sv /etc/nginx/sites-available/technicantani /etc/nginx/sites-enabled/technicantani`
 
 ## Enabling daemons at startup
 `cp /home/antani/TechnicAntani/deploy/technicantani /etc/init.d`

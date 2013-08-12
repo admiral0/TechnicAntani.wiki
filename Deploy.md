@@ -36,3 +36,5 @@ The following two commands enable nginx and technicantani start at boot.
 
 ## DONE!
 You are done. As soon as you log in, go to settings page and configure TechnicAntani.
+
+You now are almost ready to use it. [First Run](https://github.com/AntaniCraft/TechnicAntani/wiki/First-Run)

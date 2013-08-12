@@ -28,9 +28,11 @@ Edit _/etc/nginx/sites-available/technicantani_ to set domain
 `ln -sv /etc/nginx/sites-available/technicantani /etc/nginx/sites-enabled/technicantani`
 
 ## Enabling daemons at startup
-`cp /home/antani/TechnicAntani/deploy/technicantani /etc/init.d`
-`update-rc.d nginx defaults` # It should already be enable, but it's better to be 100% sure  
+`cp /home/antani/TechnicAntani/deploy/technicantani /etc/init.d`  
+The following two commands enable nginx and technicantani start at boot.
+`update-rc.d nginx defaults` # It should already be enabled, but it's better to be 100% sure  
 `update-rc.d technicantani defaults`
+`/etc/init.d/nginx start` and `/etc/init.d/technicantani start` - Start the service
 
 ## DONE!
 You are done. As soon as you log in, go to settings page and configure TechnicAntani.

@@ -1,9 +1,7 @@
 Welcome to the TechnicAntani wiki!
 # TechnicAntani
-This is a rewrite of TechnicSolder in python-django 1.5. It has a couple of requirements:
- * python >= 2.5
- * python-django >= 1.4
- * python-imaging
+This is a rewrite of TechnicSolder in python-django 1.7. It has a couple of requirements:
+ * python >= 3
  * I recommend running this on Linux or OSX. Though I've coded careful enough to possibly have it running on windows
  I cannot assure it runs 100% smooth there. So you're on your own. Ah, I also happen to drop in /dev/null issues with
  windows OS unless it's a pull request.  

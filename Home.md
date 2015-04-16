@@ -7,17 +7,10 @@ This is a rewrite of TechnicSolder in python-django 1.7. It has a couple of requ
  windows OS unless it's a pull request.  
 
 ## Why
-TechnicSolder is a good thing. Quite the best tool out there. Unfortunately it's not finished and also written in PHP.
+TechnicSolder is a good thing. Unfortunately it's written in PHP and is not meant for geeks.
 TechnicAntani adds some features that I missed when running Solder on my mc server. Here are some:
- * database-less mod repo. It means you can copy a modrepo from somebody and start building your modpack instantly.
- * adding new mods is easy. You just specify whether it's prepackaged, a coremod or a normal mod and TechnicAntani tries
- to deduce some info from it (hint: it reads mcmod.info inside the jar)
+ * database-less mod and modpack repo. It means you can copy a modrepo and pack from somebody and start hacking on your own modpack instantly.
+ * adding new mods is not easy. But there are ways to automate it. "import json" 
  * caching mechanism for mods/files
- * show only relevant mods for the current build. (Eg. When you do a mc 1.6.2 build, it shows only mods for 1.6.2 )
  * Technic Platform integration. Implements solder api
  * Other solder features
- 
-## Resources
-* [Development](https://github.com/AntaniCraft/TechnicAntani/wiki/Development) - How to setup and test in a development environment
-* [Templates](https://github.com/AntaniCraft/TechnicAntani/wiki/Templates) - How to change appearance of the pages
-* [Deploying](https://github.com/AntaniCraft/TechnicAntani/wiki/Deploy) - How to deploy to a production server - You should go here if you just wish to install TechnicAntani

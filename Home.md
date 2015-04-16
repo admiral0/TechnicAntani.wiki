@@ -6,6 +6,9 @@ This is a rewrite of TechnicSolder in python-django 1.7. It has a couple of requ
  I cannot assure it runs 100% smooth there. So you're on your own. Ah, I also happen to drop in /dev/null issues with
  windows OS unless it's a pull request.  
 
+## Usage
+Some example repos are [here](https://github.com/mosconidebugging)
+
 ## Why
 TechnicSolder is a good thing. Unfortunately it's written in PHP and is not meant for geeks.
 TechnicAntani adds some features that I missed when running Solder on my mc server. Here are some:
